@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Onarımınızı takip etmek için takip numaranızı girin.">
+  <title>Onarım durumu | IT Solutions</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-kop">
+    <a class="logo" href="/tr/">IT Solutions</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofd-menu">Menü</button>
+    <nav class="hoofd-navigatie" id="hoofd-menu" aria-label="Ana menü">
+      <a href="/tr/">Ana Sayfa</a>
+      <a href="/tr/hizmetler/">Hizmetler</a>
+      <a href="/tr/iletisim/">İletişim</a>
+      <a href="/tr/durum/" aria-current="page">Durum</a>
+    </nav>
+    <nav class="taal-navigatie" aria-label="Dil">
+      <a href="/contact/" lang="en">EN</a>
+      <a href="/nl/contact/" lang="nl">NL</a>
+      <a href="/tr/iletisim/" aria-current="true">TR</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Onarım durumu</h1>
+      <p>Onarımınızı takip etmek için takip numaranızı girin.</p>
+    </section>
+
+    <section class="sectie">
+      <form class="contact-formulier" id="status-formulier" novalidate>
+        <label for="volgnummer">Takip numarası</label>
+        <input type="text" id="volgnummer" name="volgnummer" placeholder="IT-1001" required>
+        <button class="knop" type="submit">Durumu sorgula</button>
+      </form>
+      <p class="foutmelding status-melding" id="status-onbekend" role="alert" hidden>Bu numarayla kayıtlı bir onarım bulunamadı.</p>
+      <p class="succesmelding status-melding" id="status-onderzoek" role="status" hidden>İnceleniyor</p>
+      <p class="succesmelding status-melding" id="status-wachten" role="status" hidden>Parça bekleniyor</p>
+      <p class="succesmelding status-melding" id="status-klaar" role="status" hidden>Teslime hazır</p>
+      <p class="opmerking">Örnek verilerle demo. IT-1001, IT-1002 veya IT-1003 deneyin.</p>
+    </section>
+  </main>
+
+  <footer class="site-voet">
+    <p>&copy; 2026 IT Solutions</p>
+    <a href="/tr/iletisim/">Bize ulaşın</a>
+  </footer>
+</body>
+</html>

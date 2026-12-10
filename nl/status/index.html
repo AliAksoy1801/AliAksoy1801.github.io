@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vul uw volgnummer in om uw herstelling te volgen.">
+  <title>Status van uw herstelling | IT Solutions</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-kop">
+    <a class="logo" href="/nl/">IT Solutions</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofd-menu">Menu</button>
+    <nav class="hoofd-navigatie" id="hoofd-menu" aria-label="Hoofdnavigatie">
+      <a href="/nl/">Home</a>
+      <a href="/nl/diensten/">Diensten</a>
+      <a href="/nl/contact/">Contact</a>
+      <a href="/nl/status/" aria-current="page">Status</a>
+    </nav>
+    <nav class="taal-navigatie" aria-label="Taal">
+      <a href="/contact/" lang="en">EN</a>
+      <a href="/nl/contact/" aria-current="true">NL</a>
+      <a href="/tr/iletisim/" lang="tr">TR</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Status van uw herstelling</h1>
+      <p>Vul uw volgnummer in om uw herstelling te volgen.</p>
+    </section>
+
+    <section class="sectie">
+      <form class="contact-formulier" id="status-formulier" novalidate>
+        <label for="volgnummer">Volgnummer</label>
+        <input type="text" id="volgnummer" name="volgnummer" placeholder="IT-1001" required>
+        <button class="knop" type="submit">Status opzoeken</button>
+      </form>
+      <p class="foutmelding status-melding" id="status-onbekend" role="alert" hidden>Geen herstelling gevonden met dit nummer.</p>
+      <p class="succesmelding status-melding" id="status-onderzoek" role="status" hidden>In onderzoek</p>
+      <p class="succesmelding status-melding" id="status-wachten" role="status" hidden>Wacht op onderdeel</p>
+      <p class="succesmelding status-melding" id="status-klaar" role="status" hidden>Klaar om af te halen</p>
+      <p class="opmerking">Demo met voorbeeldgegevens. Probeer IT-1001, IT-1002 of IT-1003.</p>
+    </section>
+  </main>
+
+  <footer class="site-voet">
+    <p>&copy; 2026 IT Solutions</p>
+    <a href="/nl/contact/">Neem contact op</a>
+  </footer>
+</body>
+</html>

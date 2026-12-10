@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT Solutions: custom software, network infrastructure and PC repairs.">
+  <title>IT Solutions | Software, Networks and Repairs</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-kop">
+    <a class="logo" href="/">IT Solutions</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofd-menu">Menu</button>
+    <nav class="hoofd-navigatie" id="hoofd-menu" aria-label="Main navigation">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/services/">Services</a>
+      <a href="/contact/">Contact</a>
+      <a href="/status/">Status</a>
+    </nav>
+    <nav class="taal-navigatie" aria-label="Language">
+      <a href="/" aria-current="true">EN</a>
+      <a href="/nl/" lang="nl">NL</a>
+      <a href="/tr/" lang="tr">TR</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>IT that simply works</h1>
+      <p>Custom software, reliable networks and fast hardware repairs for businesses and individuals.</p>
+      <a class="knop" href="#calculator">Estimate your price</a>
+    </section>
+
+    <section class="sectie diensten-raster">
+      <h2>Our services</h2>
+        <article class="dienst-kaart">
+          <h3>Custom software</h3>
+          <p>Web and mobile applications that fit the way your company works.</p>
+        </article>
+        <article class="dienst-kaart">
+          <h3>Network and infrastructure</h3>
+          <p>Installation and maintenance of wired networks, Wi-Fi and servers.</p>
+        </article>
+        <article class="dienst-kaart">
+          <h3>Hardware and PC repairs</h3>
+          <p>Diagnosis, repairs and upgrades for desktops and laptops.</p>
+        </article>
+    </section>
+
+    <section class="sectie" id="calculator">
+      <h2>Quote calculator</h2>
+      <p>Choose a service and the number of hours for an indicative price.</p>
+      <form class="offerte-calculator" id="offerte-formulier" novalidate>
+        <label for="dienst">Service</label>
+        <select id="dienst" required>
+          <option value="software">Custom software</option>
+          <option value="netwerk">Network and infrastructure</option>
+          <option value="reparatie">PC repair</option>
+        </select>
+        <label for="uren">Number of hours</label>
+        <input type="number" id="uren" min="1" max="200" value="2" required>
+        <button class="knop" type="submit">Calculate</button>
+        <p class="foutmelding" id="foutmelding" role="alert" hidden>Enter a whole number from 1 to 200.</p>
+        <p class="resultaat" id="resultaat" aria-live="polite" hidden>Estimated price: &euro;<output id="bedrag"></output> (excl. VAT)</p>
+      </form>
+      <p class="opmerking">Example rates only. This is not a binding quote.</p>
+    </section>
+  </main>
+
+  <footer class="site-voet">
+    <p>&copy; 2026 IT Solutions</p>
+    <a href="/contact/">Contact us</a>
+  </footer>
+</body>
+</html>

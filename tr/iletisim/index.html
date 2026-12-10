@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Size nasıl yardımcı olabileceğimizi yazın.">
+  <title>İletişim | IT Solutions</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-kop">
+    <a class="logo" href="/tr/">IT Solutions</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofd-menu">Menü</button>
+    <nav class="hoofd-navigatie" id="hoofd-menu" aria-label="Ana menü">
+      <a href="/tr/">Ana Sayfa</a>
+      <a href="/tr/hizmetler/">Hizmetler</a>
+      <a href="/tr/iletisim/" aria-current="page">İletişim</a>
+      <a href="/tr/durum/">Durum</a>
+    </nav>
+    <nav class="taal-navigatie" aria-label="Dil">
+      <a href="/contact/" lang="en">EN</a>
+      <a href="/nl/contact/" lang="nl">NL</a>
+      <a href="/tr/iletisim/" aria-current="true">TR</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>İletişim</h1>
+      <p>Size nasıl yardımcı olabileceğimizi yazın.</p>
+    </section>
+
+    <section class="sectie">
+      <form class="contact-formulier" id="contact-formulier" novalidate>
+        <label for="naam">Ad Soyad</label>
+        <input type="text" id="naam" name="naam" autocomplete="name" required>
+        <label for="email">E-posta</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="bericht">Mesaj</label>
+        <textarea id="bericht" name="bericht" rows="6" required></textarea>
+        <button class="knop" type="submit">Gönder</button>
+        <p class="foutmelding" id="contact-fout" role="alert" hidden>Adınızı, geçerli bir e-posta adresi ve en az 10 karakterlik bir mesaj girin.</p>
+        <p class="succesmelding" id="contact-succes" role="status" hidden>Bilgileriniz geçerli. Bu bir demodur: mesaj gönderilmedi.</p>
+      </form>
+    </section>
+
+    <aside class="sectie">
+      <h2>İletişim bilgileri</h2>
+      <p>Adres: eklenecek<br>Telefon: eklenecek<br>E-posta: eklenecek</p>
+    </aside>
+  </main>
+
+  <footer class="site-voet">
+    <p>&copy; 2026 IT Solutions</p>
+    <a href="/tr/iletisim/">Bize ulaşın</a>
+  </footer>
+</body>
+</html>

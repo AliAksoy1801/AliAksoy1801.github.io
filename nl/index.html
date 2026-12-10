@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT Solutions: software op maat, netwerkinfrastructuur en pc-herstellingen.">
+  <title>IT Solutions | Software, netwerken en herstellingen</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-kop">
+    <a class="logo" href="/nl/">IT Solutions</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofd-menu">Menu</button>
+    <nav class="hoofd-navigatie" id="hoofd-menu" aria-label="Hoofdnavigatie">
+      <a href="/nl/" aria-current="page">Home</a>
+      <a href="/nl/diensten/">Diensten</a>
+      <a href="/nl/contact/">Contact</a>
+      <a href="/nl/status/">Status</a>
+    </nav>
+    <nav class="taal-navigatie" aria-label="Taal">
+      <a href="/" lang="en">EN</a>
+      <a href="/nl/" aria-current="true">NL</a>
+      <a href="/tr/" lang="tr">TR</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>IT die gewoon werkt</h1>
+      <p>Software op maat, betrouwbare netwerken en snelle hardwareherstellingen voor bedrijven en particulieren.</p>
+      <a class="knop" href="#calculator">Bereken uw prijs</a>
+    </section>
+
+    <section class="sectie diensten-raster">
+      <h2>Onze diensten</h2>
+        <article class="dienst-kaart">
+          <h3>Software op maat</h3>
+          <p>Web- en mobiele applicaties die passen bij de werking van uw bedrijf.</p>
+        </article>
+        <article class="dienst-kaart">
+          <h3>Netwerk en infrastructuur</h3>
+          <p>Installatie en onderhoud van bekabelde netwerken, wifi en servers.</p>
+        </article>
+        <article class="dienst-kaart">
+          <h3>Hardware en pc-herstellingen</h3>
+          <p>Diagnose, herstellingen en upgrades voor desktops en laptops.</p>
+        </article>
+    </section>
+
+    <section class="sectie" id="calculator">
+      <h2>Offertecalculator</h2>
+      <p>Kies een dienst en het aantal uren voor een richtprijs.</p>
+      <form class="offerte-calculator" id="offerte-formulier" novalidate>
+        <label for="dienst">Dienst</label>
+        <select id="dienst" required>
+          <option value="software">Software op maat</option>
+          <option value="netwerk">Netwerk en infrastructuur</option>
+          <option value="reparatie">Pc-herstelling</option>
+        </select>
+        <label for="uren">Aantal uren</label>
+        <input type="number" id="uren" min="1" max="200" value="2" required>
+        <button class="knop" type="submit">Berekenen</button>
+        <p class="foutmelding" id="foutmelding" role="alert" hidden>Vul een geheel getal in van 1 tot 200.</p>
+        <p class="resultaat" id="resultaat" aria-live="polite" hidden>Geschatte prijs: &euro;<output id="bedrag"></output> (excl. btw)</p>
+      </form>
+      <p class="opmerking">Dit zijn voorbeeldtarieven en geen bindende offerte.</p>
+    </section>
+  </main>
+
+  <footer class="site-voet">
+    <p>&copy; 2026 IT Solutions</p>
+    <a href="/nl/contact/">Neem contact op</a>
+  </footer>
+</body>
+</html>

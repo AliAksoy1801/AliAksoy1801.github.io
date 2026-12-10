@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tell us how we can help.">
+  <title>Contact | IT Solutions</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-kop">
+    <a class="logo" href="/">IT Solutions</a>
+    <button class="menu-knop" type="button" aria-expanded="false" aria-controls="hoofd-menu">Menu</button>
+    <nav class="hoofd-navigatie" id="hoofd-menu" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/services/">Services</a>
+      <a href="/contact/" aria-current="page">Contact</a>
+      <a href="/status/">Status</a>
+    </nav>
+    <nav class="taal-navigatie" aria-label="Language">
+      <a href="/contact/" aria-current="true">EN</a>
+      <a href="/nl/contact/" lang="nl">NL</a>
+      <a href="/tr/iletisim/" lang="tr">TR</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Contact</h1>
+      <p>Tell us how we can help.</p>
+    </section>
+
+    <section class="sectie">
+      <form class="contact-formulier" id="contact-formulier" novalidate>
+        <label for="naam">Name</label>
+        <input type="text" id="naam" name="naam" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="bericht">Message</label>
+        <textarea id="bericht" name="bericht" rows="6" required></textarea>
+        <button class="knop" type="submit">Send</button>
+        <p class="foutmelding" id="contact-fout" role="alert" hidden>Enter your name, a valid email address and a message of at least 10 characters.</p>
+        <p class="succesmelding" id="contact-succes" role="status" hidden>Your details are valid. This is a demo: the message has not been sent.</p>
+      </form>
+    </section>
+
+    <aside class="sectie">
+      <h2>Contact details</h2>
+      <p>Address: to be added<br>Phone: to be added<br>Email: to be added</p>
+    </aside>
+  </main>
+
+  <footer class="site-voet">
+    <p>&copy; 2026 IT Solutions</p>
+    <a href="/contact/">Contact us</a>
+  </footer>
+</body>
+</html>
